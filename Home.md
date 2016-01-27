@@ -4,3 +4,4 @@ Welcome to the DARKphot wiki!
 
 1. Commenting
 1. Naming
+1. Refactoring
