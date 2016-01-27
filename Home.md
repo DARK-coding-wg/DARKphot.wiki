@@ -1,5 +1,10 @@
 Welcome to the DARKphot wiki!
 
+# Wiki guidelines
+Guide for markdown:
+
+
+
 # Coding guidelines
 
 1. Commenting
