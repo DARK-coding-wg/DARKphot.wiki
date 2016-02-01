@@ -8,15 +8,3 @@ Welcome to the DARKphot wiki!
 * [Product Backlog](Product_Backlog.md)
 
 
-
-# Wiki guidelines
-
-
-
-
-# Coding guidelines
-
-
-
-
-# Product Backlog
