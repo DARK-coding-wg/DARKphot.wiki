@@ -2,7 +2,7 @@
 
 # Docstring
 The final common format is currently under discussion: 
-
+<https://github.com/DARK-coding-wg/DARKphot/issues/1>
 
 # Commenting
 # Naming
