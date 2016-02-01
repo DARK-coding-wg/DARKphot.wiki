@@ -1,4 +1,4 @@
-## Prioritized List
+# Prioritized List
 1. Retrieve Data
     1. Retrieve photometric data - flux, wavelength, error 
         1. Retrieve online data based on source name
@@ -30,8 +30,8 @@
     1. Develop web interface 
     1. Develop special modules for specific groups/catalogs like LARS or COSMOS
 
-## Organized List
-### Retrieve data
+# Organized List
+## Retrieve data
 1. Retrieve online data
     * Query based on astrometry
         - As a user I want to be able to download SED data from RA, Dec to have data for un-named sources
@@ -52,7 +52,7 @@
         - As an astronomer creating my own photometry, I want to be able to compare this photometry to publicly available photometry in the same and other bands so that I can identify possible problems.
         - As a software developer I want to make our query as flexible as possible to accomodate the addition of future desired data. 
 
-### Do something with data
+## Do something with data
 1. Photometry (SED fits)
     * Data needed
         - Wavelength
@@ -99,7 +99,7 @@
         - As a user I would like to easily see the abstract and/or paper that public observations come from	
         - As a user I would like to adjust what is shown by the mouse cursor. 
 		
-### User interface
+## User interface
 1. Filter data
     * Example user stories:
         - As someone concerned with faint sources I want to be able to filter observations based on a S/N cut
@@ -114,7 +114,7 @@
     * Example user stories:	
         - As a user unfamiliar with python I want to access the tool via a webtool so that I can still use the tool without learning a new language
 
-### Additional functionality
+## Additional functionality
 1. Search by SED shape
     * Example user stories
         - As a theorist I would like to retrieve objects based on an input SED to compare their properties with those of my models
