@@ -1,7 +1,7 @@
 
 
 # Docstring
-The final common format is currently under discussion: <#1>
+The final common format is currently under discussion: 
 
 
 # Commenting
