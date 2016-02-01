@@ -1,6 +1,9 @@
 
 
 # Docstring
+The final common format is currently under discussion: #1
+
+
 # Commenting
 # Naming
 # Refactoring
