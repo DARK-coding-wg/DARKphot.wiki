@@ -41,4 +41,39 @@
 
     ## More complex stuff. Get data from http://www.gregreda.com/2013/10/26/intro-to-pandas-data-structures/
 
-    
+    # pass in column names for each CSV
+    u_cols = ['user_id', 'age', 'sex', 'occupation', 'zip_code']
+    users = pd.read_csv('u.user', sep='|', names=u_cols)
+
+    r_cols = ['user_id', 'movie_id', 'rating', 'unix_timestamp']
+    ratings = pd.read_csv('u.data', sep='\t', names=r_cols)
+
+    # the movies file contains columns indicating the movie's genres
+    # let's only load the first five columns of the file with usecols
+    m_cols = ['movie_id', 'title', 'release_date', 'video_release_date', 'imdb_url']
+    movies = pd.read_csv('u.item', sep='|', names=m_cols, usecols=range(5))
+
+    ## Quick-look at the data
+    ratings.info()
+    ratings.describe()
+    users.head()
+    movies.head(10)
+    ratings.tail()
+
+    ## Create one merged DataFrame
+    movie_ratings = pd.merge(movies, ratings)
+    lens = pd.merge(movie_ratings, users)
+    lens.info()
+
+    ## Figure out which movies have the most ratings.
+    lens[lens['title'] == lens['title'][0]]                                # Look at all rows that review Toy Story
+    most_rated = lens.groupby('title').size().sort_values(ascending=False)[:25]  # lens.groupby('title') provides an object that accesses the dataframe in a special way. 
+
+    ## Which movies have the highest rating?
+    movie_stats = lens.groupby('title').agg({'rating': [np.size, np.mean]})  # Apply the np.size and np.mean functions to the "grouped" parts of the dataframe
+    movie_stats.head()
+    movie_stats.sort_values([('rating', 'mean')], ascending=False).head()  # Notice the way of slicing the column using a tuple inside a list
+
+    ## Limit our list to only the movies with at least 100 ratings
+    atleast_100 = movie_stats['rating']['size'] >= 100      # Notice another way of slicing the column using two slices. 
+    movie_stats[atleast_100].sort_values([('rating', 'mean')], ascending=False)[:25]
