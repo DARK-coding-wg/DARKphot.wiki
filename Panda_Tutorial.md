@@ -10,6 +10,11 @@
 
 # Code used in Meeting on 3. February
 
+    ## Import relevant modules
+    import pandas as pd
+    import numpy as np
+    import matplotlib.pyplot as plt 
+
     ## Defining Series objects and slicing
     series = pd.Series([1,2,3,4,5])
     series[0:3]
@@ -40,7 +45,6 @@
     pd.merge(left_frame, right_frame, left_on='key', right_on='key', how='outer')  # Same as above, but can specify different columns in left_frame and right_frame. Can also use keys right_index=True to merge using indices.
 
     ## More complex stuff. Get data from http://www.gregreda.com/2013/10/26/intro-to-pandas-data-structures/
-
     # pass in column names for each CSV
     u_cols = ['user_id', 'age', 'sex', 'occupation', 'zip_code']
     users = pd.read_csv('u.user', sep='|', names=u_cols)
@@ -66,7 +70,7 @@
     lens.info()
 
     ## Figure out which movies have the most ratings.
-    lens[lens['title'] == lens['title'][0]]                                # Look at all rows that review Toy Story
+    lens[lens['title'] == lens['title'][0]]  # Look at all rows that review Toy Story
     most_rated = lens.groupby('title').size().sort_values(ascending=False)[:25]  # lens.groupby('title') provides an object that accesses the dataframe in a special way. 
 
     ## Which movies have the highest rating?
