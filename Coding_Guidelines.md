@@ -1,10 +1,12 @@
 
 
-# Docstring
+# Docstring and commenting
 The final common format is currently under discussion: 
-<https://github.com/DARK-coding-wg/DARKphot/issues/1>
+<https://github.com/DARK-coding-wg/DARKphot/issues/1>.
 
-# Commenting
+We agreed to follow these guidelines:
+https://google.github.io/styleguide/pyguide.html?showone=Comments#Comments
+
 # Naming
 # Refactoring
 # References
