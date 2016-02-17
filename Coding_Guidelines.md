@@ -4,7 +4,7 @@
 The final common format is currently under discussion: 
 <https://github.com/DARK-coding-wg/DARKphot/issues/1>.
 
-We agreed to follow these guidelines:
+Feb 14: We agreed to follow these guidelines:
 https://google.github.io/styleguide/pyguide.html?showone=Comments#Comments
 
 # Naming
