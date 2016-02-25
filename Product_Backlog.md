@@ -44,6 +44,8 @@
         - As a user I want to get local data
         - As a user I want to make module that can read different formats so I can access different catalogs
         - As a user with many catalogs I want to cross-match local catalogs and retrieve all relevant information for a set of sources. 
+        - As a user with catalogs with different resolution, I want to be able to retrieve data from all matches within a search radius 
+        - As a user interested in most likely cross-matches, I want to be able to retrieve data only from the _most likely_ counterpart
         - As a user with catalogs of physical parameters of galaxies like redshift, stellar mass, etc., I want to be able to cross-match and retrieve these properties from local catalogs. 
 1. Combine local and online data
     * Example user stories:
