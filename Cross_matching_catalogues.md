@@ -1,4 +1,4 @@
-**## Add links to different ways of cross-matching:**
+## ** Add links to different ways of cross-matching:**
 
 # Astropy:
 
