@@ -9,4 +9,4 @@ Welcome to the DARKphot wiki!
 * [Definition of Done](Definition_Of_Done)
 * [Pandas Tutorial](Panda_Tutorial)
 * [Scrum](Scrum)
-* [Cross-matching](Cross_matching_catalogues)
+* [Cross-matching catalogues](Cross_matching_catalogues)
