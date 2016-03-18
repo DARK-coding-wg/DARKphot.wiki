@@ -1,4 +1,4 @@
-[Local catalogue by ra/dec]()
+[Local catalogue by ra/dec](Local catalogoue by ra dec)
 
 - Local catalogue by RA/dec
     - Inputs:
