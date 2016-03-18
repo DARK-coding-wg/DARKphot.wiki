@@ -12,3 +12,4 @@ Welcome to the DARKphot wiki!
 * [Cross-matching catalogues](Cross_matching_catalogues)
 * [Unit testing](Unit_testing)
 * [Conceptualization](Conceptualization)
+* [Pair Programming](Pair Programming)
