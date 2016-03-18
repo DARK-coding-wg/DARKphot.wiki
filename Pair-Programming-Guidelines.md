@@ -6,7 +6,7 @@ In pair programming, two programmers share a single computer. One person codes a
     - Driver generally has more of a focus on the details like syntax, etc.
     - Navigator generally can keep a wider focus about where the code fits within the scope of the larger project.
 - Both people in the pair are actively participating, with lots of communication
-    - It’s crucial especially for the driver to always talk about what they’re doing.
+    - It’s crucial especially for the driver to always talk about what they’re doing and why. 
     - This will keep the navigator involved, and it will ensure that you actually understand what’s happening.
 - Swapping of keyboard/mouse should happen quite often, but try to maintain about a 50/50 split (at least at beginning).
     - Start off swapping every 3-6 minutes. Can even set a timer if you’re having a hard time remembering to swap.
