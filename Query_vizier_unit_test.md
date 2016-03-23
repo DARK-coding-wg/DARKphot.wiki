@@ -1,15 +1,19 @@
-Query vizier modules:
+# Query vizier modules that needs testing:
 
-query_vizier
-
-get_all_dataframes
-
+**Finished:**
 _read_vo_table (Done Nick)
-
-_download_from_vizier 
 
 _create_url (Done Per?)
 
 _replace_frequency_with_wavelength (Done Nick)
 
-_check_coords
+_check_coords (Done Peter & Mikkel)
+
+**Not Finished:**
+query_vizier
+
+get_all_dataframes
+
+_download_from_vizier
+
+
