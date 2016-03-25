@@ -10,12 +10,14 @@ _replace_frequency_with_wavelength (Done Nick)
 
 _check_coords (Done Peter & Mikkel)
 
+_download_from_vizier
+
 **Not Finished:**
 
 query_vizier
 
 get_all_dataframes
 
-_download_from_vizier
+
 
 
